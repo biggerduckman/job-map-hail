@@ -1,7 +1,7 @@
 {
- "built": "2026-12-03 08:42 EST",
- "window_start": "2025-12-03",
- "window_end": "2026-12-03",
+ "built": "2026-12-04 14:50 EST",
+ "window_start": "2025-12-04",
+ "window_end": "2026-12-04",
  "bbox": [
   -84.75,
   35.4,
@@ -19,9 +19,9 @@
    "2.0\u20132.49\"",
    "2.5\"+"
   ],
-  "first_file": "2025-12-03",
-  "last_file": "2026-12-01",
-  "files_checked": 364,
+  "first_file": "2025-12-04",
+  "last_file": "2026-12-03",
+  "files_checked": 365,
   "hail_days": 67,
   "features": 95,
   "events": [
@@ -367,7 +367,7 @@
   "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
   "storm_events_through": "2026-08-31",
   "prelim_from": "2026-09-01",
-  "prelim_days_checked": 93,
+  "prelim_days_checked": 94,
   "points": 87,
   "points_prelim": 7,
   "wind_days": 20,
