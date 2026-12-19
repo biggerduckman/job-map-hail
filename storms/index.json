@@ -1,7 +1,7 @@
 {
- "built": "2026-12-18 11:53 EST",
- "window_start": "2025-12-18",
- "window_end": "2026-12-18",
+ "built": "2026-12-19 11:00 EST",
+ "window_start": "2025-12-19",
+ "window_end": "2026-12-19",
  "bbox": [
   -84.75,
   35.4,
@@ -19,8 +19,8 @@
    "2.0\u20132.49\"",
    "2.5\"+"
   ],
-  "first_file": "2025-12-18",
-  "last_file": "2026-12-17",
+  "first_file": "2025-12-19",
+  "last_file": "2026-12-18",
   "files_checked": 365,
   "hail_days": 67,
   "features": 95,
@@ -367,10 +367,10 @@
   "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
   "storm_events_through": "2026-08-31",
   "prelim_from": "2026-09-01",
-  "prelim_days_checked": 108,
-  "points": 87,
+  "prelim_days_checked": 109,
+  "points": 80,
   "points_prelim": 7,
-  "wind_days": 20,
+  "wind_days": 19,
   "zone_high_wind": [
    {
     "date": "2026-03-16",
@@ -416,21 +416,6 @@
     "src": "NOAA Storm Events",
     "prelim": false,
     "id": "1313209"
-   },
-   {
-    "date": "2025-12-18",
-    "time_et": "6:00 pm",
-    "type": "High Wind",
-    "kts": 68.0,
-    "mph": 78,
-    "mag_type": "measured gust",
-    "place": "",
-    "county": "Sevier/Smoky Mountains",
-    "damage": "",
-    "note": "The Cove Mountain Fire Tower wind instrumentation recorded wind advisory gusts from non-thunderstorm winds between 4 PM LST and 2 AM LST, with high wind criteria gusts between 6 PM and 1 AM. The peak gust occurred at 11 PM LST with a magnitude of 78 mph. The observation tower als",
-    "src": "NOAA Storm Events",
-    "prelim": false,
-    "id": "1308048"
    }
   ]
  }
